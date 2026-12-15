@@ -323,45 +323,4 @@ Tests 1 through 7 test normal behavior.
 
 Tests 8 through 10 test edge cases and error handling.
 
-## Project Structure
 
-```text
-FredASM/
-├── interpreter.cpp
-├── README.md
-├── examples/
-│   ├── fizzbuzz.fred
-│   └── fibonacci.fred
-└── tests/
-    ├── test1.fred
-    ├── test2.fred
-    ├── test3.fred
-    ├── test4.fred
-    ├── test5.fred
-    ├── test6.fred
-    ├── test7.fred
-    ├── test8.fred
-    ├── test9.fred
-    └── test10.fred
-```
-
-## Limitations
-
-FredASM is intentionally a small assembly language. It currently has only eight registers and 256 memory locations.
-
-Conditional control flow is limited because JE only checks whether two values are equal.
-
-The interpreter currently executes the text representation of FredASM instructions directly instead of assembling and executing the binary representation.
-
-FredASM also currently supports only integer values in registers and memory.
-
-## Future Improvements
-
-Future versions of FredASM could include:
-
-- Additional conditional jumps such as greater-than and less-than
-- More memory
-- Additional data types
-- Comments inside `.fred` source files
-- More arithmetic instructions
-- An assembler that converts FredASM source code into its binary representation
