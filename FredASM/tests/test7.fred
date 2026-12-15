@@ -1,0 +1,12 @@
+SET F1 10
+SET F2 10
+
+CMP F1 F2
+JE equal
+
+TEXT "Not Equal"
+END
+
+equal:
+TEXT "Equal"
+END

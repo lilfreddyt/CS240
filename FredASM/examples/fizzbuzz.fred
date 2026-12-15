@@ -1,0 +1,45 @@
+SET F1 1
+SET F2 16
+SET F3 15
+SET F4 3
+SET F5 5
+SET F7 0
+
+loop:
+COPY F6 F1
+MOD F6 F3
+CMP F6 F7
+JE fizzbuzz
+
+COPY F6 F1
+MOD F6 F4
+CMP F6 F7
+JE fizz
+
+COPY F6 F1
+MOD F6 F5
+CMP F6 F7
+JE buzz
+
+SHOW F1
+JMP next
+
+fizzbuzz:
+TEXT "FizzBuzz"
+JMP next
+
+fizz:
+TEXT "Fizz"
+JMP next
+
+buzz:
+TEXT "Buzz"
+
+next:
+INC F1
+CMP F1 F2
+JE done
+JMP loop
+
+done:
+END
